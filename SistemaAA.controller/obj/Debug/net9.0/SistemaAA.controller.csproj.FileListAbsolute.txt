@@ -15,3 +15,4 @@ C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.control
 C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.controller\obj\Debug\net9.0\SistemaAA.controller.pdb
 C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.controller\obj\Debug\net9.0\SistemaAA.controller.genruntimeconfig.cache
 C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.controller\obj\Debug\net9.0\ref\SistemaAA.controller.dll
+C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.controller\obj\Debug\net9.0\SistemaAA.controller.sourcelink.json

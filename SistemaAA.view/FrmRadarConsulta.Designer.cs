@@ -50,6 +50,7 @@
             Controls.Add(dataGridView1);
             Name = "FrmRadarConsulta";
             Text = "Consultar Radares";
+            Load += FrmRadarConsulta_Load;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
         }

@@ -1,7 +1,12 @@
-﻿namespace SistemaAA.model
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+
+namespace SistemaAA.model
 {
+    [Table("Alvo")]
     public class Alvo
     {
+        [Key]
         public int Id_alvos { get; set; }
         public short Id_sistema { get; set; }
         public bool St_identificacao { get; set; }

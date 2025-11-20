@@ -1,6 +1,5 @@
-﻿using SistemaAA.model;
-using Microsoft.EntityFrameworkCore;
-using MinhaApp.Model;
+﻿using Microsoft.EntityFrameworkCore;
+using SistemaAA.model;
 
 namespace SistemaAA.controller
 {
@@ -9,7 +8,7 @@ namespace SistemaAA.controller
         public List<Artilharia> Listar()
         {
             using var db = new AppDbContext();
-            return db.Artilharias
+            return db.Artilharia
                 .Include(a => a.Sistema)
                 .ToList();
         }

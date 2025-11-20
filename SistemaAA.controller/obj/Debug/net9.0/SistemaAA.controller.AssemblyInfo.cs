@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SistemaAA.controller")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2c09fb52932c0dab334600edde9439e4f64c1fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("SistemaAA.controller")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SistemaAA.controller")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

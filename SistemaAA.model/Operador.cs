@@ -1,9 +1,13 @@
 ﻿using SistemaAA.model;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
-namespace SistemaAA.Model
+namespace SistemaAA.model
 {
+    [Table("Operador")]
     public class Operador
     {
+        [Key]
         public int Id_operador { get; set; }
         public short Id_sistema { get; set; }
         public string Nome { get; set; }

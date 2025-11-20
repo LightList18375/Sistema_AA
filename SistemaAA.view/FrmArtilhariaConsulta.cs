@@ -1,4 +1,6 @@
-﻿using SistemaAA.controller;
+﻿using Microsoft.EntityFrameworkCore;
+using SistemaAA.controller;
+using SistemaAA.model;
 
 namespace SistemaAA.view
 {
@@ -8,11 +10,37 @@ namespace SistemaAA.view
         public FrmArtilhariaConsulta()
         {
             InitializeComponent();
+            this.Load += FrmArtilhariaConsulta_Load;
         }
 
         private void FrmArtilhariaConsulta_Load(object sender, EventArgs e)
         {
-            dataGridView1.DataSource = controller.Listar();
+            try
+            {
+                using var db = new AppDbContext();
+                {
+                    db.Database.OpenConnection();
+                    db.Database.CloseConnection();
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erro ao conectar ao banco de dados: " + ex.Message);
+                return;
+            }
+            try
+            {
+                var Lista = controller.Listar();
+                dataGridView1.DataSource = Lista;
+
+                dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+                dataGridView1.ReadOnly = true;
+                dataGridView1.AllowUserToAddRows = false;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erro ao carregar os radares: " + ex.Message);
+            }
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)

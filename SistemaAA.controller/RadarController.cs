@@ -1,6 +1,5 @@
 ﻿using SistemaAA.model;
 using Microsoft.EntityFrameworkCore;
-using MinhaApp.Model;
 
 namespace SistemaAA.controller
 {
@@ -9,9 +8,9 @@ namespace SistemaAA.controller
         public List<Radar> Listar()
         {
             using var db = new AppDbContext();
-            return db.Radares
+            return db.Radar
                 .Include(r => r.Sistema)
-                .ToList();
+                .ToList(); 
         }
     }
 }
