@@ -50,6 +50,7 @@
             Controls.Add(dataGridView1);
             Name = "FrmArtilhariaConsulta";
             Text = "Consultar Artilharias";
+            Load += FrmArtilhariaConsulta_Load_1;
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             ResumeLayout(false);
         }

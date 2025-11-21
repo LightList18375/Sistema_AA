@@ -52,3 +52,5 @@ C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.view\ob
 C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.view\obj\Debug\net9.0-windows\SistemaAA.view.pdb
 C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.view\obj\Debug\net9.0-windows\SistemaAA.view.genruntimeconfig.cache
 C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.view\obj\Debug\net9.0-windows\ref\SistemaAA.view.dll
+C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.view\obj\Debug\net9.0-windows\SistemaAA.view.Frm_login.resources
+C:\Users\pedro\source\repos\Trabalho_Linguagens_De_Programacao\SistemaAA.view\obj\Debug\net9.0-windows\SistemaAA.view.Frm_principal.resources

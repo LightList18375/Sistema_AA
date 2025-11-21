@@ -45,11 +45,11 @@
             // 
             // button1
             // 
-            button1.Location = new Point(50, 56);
+            button1.Location = new Point(307, 58);
             button1.Name = "button1";
-            button1.Size = new Size(143, 58);
+            button1.Size = new Size(185, 58);
             button1.TabIndex = 1;
-            button1.Text = "button1";
+            button1.Text = "Confirmar Seleção";
             button1.UseVisualStyleBackColor = true;
             button1.Click += btnConfirmar_Click;
             // 

@@ -10,5 +10,11 @@
     <Compile Update="FrmSelecionarAlvos.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="Frm_login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>
