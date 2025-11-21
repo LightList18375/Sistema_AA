@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FrmArtilhariaConsulta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRadarConsulta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmSelecionarAlvos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frm_menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Registro de Artilharia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Registro de Radar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
